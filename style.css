@@ -1,0 +1,194 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    color: #333;
+    line-height: 1.6;
+}
+.containre{
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header */
+header{
+    padding: 25px 0;
+    position: absolute;
+    width: 100%;
+    z-index: 100;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+    font-size: 24px;
+    font-weight: 700;
+    color: white;
+    text-decoration: none;
+}
+.nav-link a{
+    margin-left: 30px;
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+.nav-link a:hover{
+    color: #f1c40f;
+}
+
+/* Hero Section */
+.hero{
+    height: 100vh;
+    background: url(img/hero\ img.jpeg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+.hero::after{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.548) 0%, rgba(0,0,0,0.3) 100%);
+}
+.hero-content{
+    position: relative;
+    z-index: 2;
+    color: white;
+    max-width: 600px;
+}
+h1{
+    font-size: 60px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    line-height: 1.2;
+}
+p{
+    font-size: 18px;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+.btn{
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #f1c40f;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+.btn:hover{
+    background-color: #f39c12;
+}
+
+/* Destinations */
+.destinations{
+    padding: 100px 0;
+    background-color: #f9f9f9;
+}
+.section-title{
+    text-align: center;
+    margin-bottom: 60px;
+}
+.section-title h2{
+    font-size: 36px;
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+.destination-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+.destination-card{
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow:  0 5px 15px rgba(0,0,0,0.1);
+    transition: all 0.3s;
+}
+.destination-card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+.imge{
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+}
+.imge img{
+    width: 100%;
+    height: 100%;
+}
+.destination-content{
+    padding: 25px;
+}
+.destination-content h3{
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+.destination-content p{
+    font-size: 16px;
+    color: #7f8c8d;
+    margin-bottom: 20px;
+}
+.price{
+    font-size: 20px;
+    font-weight: 700;
+    color: #d1a700;
+}
+
+/* Newsletter */
+.newsletter{
+    padding: 80px 0;
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+}
+.newsletter h2{
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+.newsletter p{
+    max-width: 600px;
+    margin: 0 auto 30px;
+    opacity: 0.9;
+}
+.newsletter-form{
+    display: flex;
+    max-width: 500px;
+    margin: 0 auto;
+}
+.newsletter-form input{
+    flex: 1;
+    padding: 15px;
+    border: none;
+    border-radius: 5px 0 0 5px;
+    font-size: 16px;
+}
+.newsletter-form button{
+    padding: 15px 25px;
+    background-color: #f1c40f;
+    color: #333;
+    border: none;
+    border-radius: 0 5px 5px 0;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.newsletter-form button:hover{
+    background-color: #f39c12;
+}
